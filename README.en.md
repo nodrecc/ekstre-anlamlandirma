@@ -2,7 +2,7 @@
 
 [Türkçe](README.md) · **English**
 
-An open source Windows application for accountants who import Excel or CSV bank statements into Zirve. It suggests account codes for bank transactions and exports reviewed entries as an XLS draft.
+An open source Windows application for accountants importing Excel or CSV bank statements into Zirve. It suggests account codes and exports reviewed transactions as an XLS draft.
 
 When a bank transfer names both your client and their customer, which account should the bookkeeper choose? Ekstre Anlamlandırma is a Windows desktop application for accounting offices working with Turkish bank statements. It reads transactions, checks their direction, and looks up the parties in each client’s chart of accounts. You review the suggested offset account and decide whether to apply it before exporting a draft for Zirve accounting software.
 
