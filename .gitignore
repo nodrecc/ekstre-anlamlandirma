@@ -1,0 +1,36 @@
+# Python environments and build output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.build-deps/
+.smoke-data/
+.pytest_cache/
+build/
+dist/
+*.exe
+*.dll
+*.zip
+
+# Secrets and local application data
+.env
+.env.*
+*.pem
+*.key
+*.sqlite*
+*.db
+*.db-*
+*.log
+data/
+exports/
+Arsiv/
+Windows/
+
+# Statements, account plans and vouchers
+*.csv
+*.xls
+*.xlsx
+*.xlsm
+*.pdf
+!/examples/ornek-ekstre.csv
+!/examples/ornek-hesap-plani.xlsx
