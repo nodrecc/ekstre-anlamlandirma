@@ -28,6 +28,8 @@ The [sample statement](examples/ornek-ekstre.csv) and [sample chart of accounts]
 
 ## Working with your own statements
 
+**Every row is red after importing my spreadsheet.** If the statement omits the currency, the app can still read the transactions but flags rows whose currency it cannot verify. If **Hata kontrolü** (error review) shows a currency warning, open **Sütunları eşleştir → Varsayılan para birimi** (map columns → default currency), select the actual currency of the bank account (**TRY** for Turkish lira), and confirm. The app checks the rows again. Open **Hata kontrolü** for details on any rows still marked red.
+
 - **Import and reconcile.** Load an XLS, XLSX, or CSV file. If your bank uses unfamiliar column headers, open **Sütunları eşleştir** (map columns) and select the date, description, amount and, if available, balance fields. **Hata kontrolü** lists balance discrepancies and fields that could not be read. Use **Ham satırlar** to inspect the original rows.
 - **Save a rule for recurring transactions.** For example, assign the appropriate code to a recurring bank charge, then use **Kural oluştur** (create rule) to select a distinctive part of its description. Preview the matching rows. Each rule applies to a specific client, currency, and transaction direction.
 - **Reuse past bookkeeping decisions.** **Geçmiş fişten öğren** (learn from previous vouchers) derives rule candidates from a Zirve journal spreadsheet or a text based voucher PDF. You review them before saving. Bank statement imports accept XLS, XLSX, and CSV.

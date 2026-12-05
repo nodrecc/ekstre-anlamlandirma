@@ -14,6 +14,8 @@ Paket Windows x64 içindir. Python ve Excel kurulumu gerekmez. Uygulama ekstrele
 
 ## Ekstreyi kontrol etme
 
+**Ekstreyi yükledim, bütün satırlar kırmızı görünüyor.** Excel dosyasında para birimi yazmıyorsa uygulama hareketleri okuyabilir, ancak para birimini doğrulayamadığı satırları kırmızı işaretler. **Hata kontrolü** sekmesinde para birimi uyarısı görüyorsanız **Sütunları eşleştir → Varsayılan para birimi** alanından hesabın gerçek para birimini seçin (TL hesabı için **TRY**) ve eşleştirmeyi onaylayın. Satırlar yeniden değerlendirilir. Hâlâ kırmızı satır varsa nedenini **Hata kontrolü** sekmesinden görebilirsiniz.
+
 **Tüm verileri sıfırla** düğmesi onaydan sonra uygulamadaki mükellefleri, ekstreleri, hesap planlarını ve kayıtlı kuralları siler. Bilgisayardaki orijinal Excel dosyaları korunur.
 
 - **Hareketler** tarih, açıklama, giriş, çıkış, bakiye, döviz birimi ve kaynak satırı gösterir. Kontrol gerektiren hareketler kırmızı işaretlenir.

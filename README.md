@@ -28,6 +28,8 @@ Bir havalenin açıklamasında hem müşterinin hem de mükellefin adı yazıyor
 
 ## Kendi ekstrenizle çalışma
 
+**Ekstreyi yükledim, bütün satırlar kırmızı görünüyor.** Excel dosyasında para birimi yazmıyorsa uygulama hareketleri okuyabilir, ancak para birimini doğrulayamadığı satırları kırmızı işaretler. **Hata kontrolü** sekmesinde para birimi uyarısı görüyorsanız **Sütunları eşleştir → Varsayılan para birimi** alanından hesabın gerçek para birimini seçin (TL hesabı için **TRY**) ve eşleştirmeyi onaylayın. Satırlar yeniden değerlendirilir. Hâlâ kırmızı satır varsa nedenini **Hata kontrolü** sekmesinden görebilirsiniz.
+
 - **Ekstreyi okuyun.** XLS, XLSX veya CSV yükleyin. Bankanızın başlıkları tanınmazsa **Sütunları eşleştir** ekranında tarih, açıklama, tutar ve varsa bakiye alanlarını seçin. **Hata kontrolü** bakiyedeki farkları veya okunamayan alanları gösterir. **Ham satırlar** ile kaynağa dönebilirsiniz.
 - **Tekrarlanan işlemler için kural oluşturun.** Örneğin her ay aynı açıklamayla gelen bir banka masrafına hesap kodunu bir kez verip **Kural oluştur** ile açıklamanın ilgili bölümünü seçin. Önizlemede hangi satırların eşleştiğini görürsünüz. Kurallar mükellefe, para birimine ve giriş/çıkış yönüne bağlıdır.
 - **Geçmiş kayıtları kullanın.** **Geçmiş fişten öğren** ile Zirve yevmiye Excel’inden veya metin içeren muhasebe fişi PDF’sinden kural adayları çıkarabilirsiniz. Kaydetmeden önce adayları siz incelersiniz. Banka ekstresi girişi için desteklenen dosyalar XLS, XLSX ve CSV’dir.
