@@ -1,6 +1,8 @@
-# Ekstre Anlamlandırma · Bank Statement Assistant
+# Ekstre Anlamlandırma – Bank statement import for Zirve
 
 [Türkçe](README.md) · **English**
+
+An open source Windows application for accountants who import Excel or CSV bank statements into Zirve. It suggests account codes for bank transactions and exports reviewed entries as an XLS draft.
 
 When a bank transfer names both your client and their customer, which account should the bookkeeper choose? Ekstre Anlamlandırma is a Windows desktop application for accounting offices working with Turkish bank statements. It reads transactions, checks their direction, and looks up the parties in each client’s chart of accounts. You review the suggested offset account and decide whether to apply it before exporting a draft for Zirve accounting software.
 
@@ -26,7 +28,7 @@ The [sample statement](examples/ornek-ekstre.csv) and [sample chart of accounts]
 
 *“Uygula” selects a suggestion for application. The separate “EVREN” column lets you request another opinion on an eligible row. The account codes in this example belong to the demo client.*
 
-## Working with your own statements
+## How to import an Excel bank statement into Zirve
 
 **Every row is red after importing my spreadsheet.** If the statement omits the currency, the app can still read the transactions but flags rows whose currency it cannot verify. If **Hata kontrolü** (error review) shows a currency warning, open **Sütunları eşleştir → Varsayılan para birimi** (map columns → default currency), select the actual currency of the bank account (**TRY** for Turkish lira), and confirm. The app checks the rows again. Open **Hata kontrolü** for details on any rows still marked red.
 
